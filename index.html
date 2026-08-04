@@ -294,9 +294,6 @@
                 </div>
             </div>
         </footer>
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/bcryptjs/2.2.0/bcrypt.min.js"
-            integrity="sha512-BJZhA/ftU3DVJvbBMWZwp7hXc49RJHq0xH81tTgLlG16/OkDq7VbNX6nUnx+QY4bBZkXtJoG0b0qihuia64X0w=="
-            crossorigin="anonymous" referrerpolicy="no-referrer"></script>
         <script>
             let playBtns = document.querySelectorAll('.play-btn');
 
@@ -318,7 +315,6 @@
                     if (inp === null) return; // user cancelled
 
                     e(inp).then(h => {
-                        console.log(h,c.a1);
                         if (h === c.a1) {
                             const link = btn.previousElementSibling.getAttribute("src");
                             window.location.href = link;
