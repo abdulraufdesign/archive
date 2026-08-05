@@ -309,7 +309,7 @@
             playBtns.forEach(btn => {
                 btn.addEventListener('click',async () => {
                     
-                    const c = await fetch("/_.json").then(c => c.json()).then(d => d).catch(e => console.log(e));
+                    const c = await fetch("/archive/_.json").then(c => c.json()).then(d => d).catch(e => console.log(e));
                     
                     const inp = prompt("Enter password provided to you just now:");
                     if (inp === null) return; // user cancelled
